@@ -7,7 +7,6 @@ An interactive Python CLI tool that collects student contact details, education,
 - **Repository:** https://github.com/sakthi1848/Studenrt-cvs
 - **Main Source File:** [student_cv.py](https://github.com/sakthi1848/Studenrt-cvs/blob/main/student_cv.py)
 - **Author Profile:** https://github.com/sakthi1848
-- **Web Showcase Hub:** https://sakthi1848.github.io/WebInterface---Projects/
 
 ## ✨ Key Features
 
@@ -47,5 +46,4 @@ python student_cv.py
 
 - **Sakthivel S**
 - **GitHub:** [@sakthi1848](https://github.com/sakthi1848)
-- **Project Hub:** [Web Projects Showcase](https://sakthi1848.github.io/WebInterface---Projects/)
 - **Department:** B.E. CSE — Cyber Security
